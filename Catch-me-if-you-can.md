@@ -4,23 +4,23 @@
 
 Development for the film started in 1980 but did not progress until 1997 when the film rights to Abagnale’s book were sold to Spielberg's DreamWorks. David Fincher, Gore Verbinski, Lasse Hallström, Miloš Forman and Cameron Crowe had all been possible candidates for director before Spielberg decided to direct. Filming took place from February to May 2002. The film was a financial and critical success, and the real Abagnale reacted positively to it.
 
-* Directed by: Steven Spielberg
-* Produced by: Steven Spielberg, Walter F. Parkes
-* Release date: December 25, 2002
-* Budget: $52 million
+* **Directed by:** Steven Spielberg
+* **Produced by:** Steven Spielberg, Walter F. Parkes
+* **Release date:** December 25, 2002
+* **Budget:** $52 million
 
-##Cast##
+## Cast
 
-* Leonardo DiCaprio as Frank Abagnale, Jr. 
-* Tom Hanks as Carl Hanratty
-* Christopher Walken as Frank Abagnale
-* Nathalie Baye as Paula Abagnale
-* Amy Adams as Brenda Strong
-* Martin Sheen as Roger Strong
-* James Brolin as Jack Barnes
-* Nancy Lenehan as Carol Strong
+* **Leonardo DiCaprio** as Frank Abagnale, Jr. 
+* **Tom Hanks** as Carl Hanratty
+* **Christopher Walken** as Frank Abagnale
+* **Nathalie Baye** as Paula Abagnale
+* **Amy Adams** as Brenda Strong
+* **Martin Sheen** as Roger Strong
+* **James Brolin** as Jack Barnes
+* **Nancy Lenehan** as Carol Strong
 
-##Plot##
+## Plot
 
 In 1963, teen-aged Frank Abagnale (Leonardo DiCaprio) lives in New Rochelle, New York with his father Frank Abagnale, Sr. (Christopher Walken), and French mother Paula (Nathalie Baye). When Frank Sr. is denied a business loan at Chase Manhattan Bank due to unknown difficulties with the IRS, the family is forced to move from their large home to a small apartment. Paula carries on an affair with Jack (James Brolin), a friend of her husband. Meanwhile, Frank poses as a substitute teacher in his French class. Frank’s parents file for divorce, and Frank runs away. When he runs out of money, he begins relying on confidence scams to get by. Soon, Frank’s cons increase and he even impersonates an airline pilot. He forges Pan Am payroll checks and succeeds in stealing over $2.8 million.
 
