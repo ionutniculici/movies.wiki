@@ -1,3 +1,4 @@
+![](http://ia.media-imdb.com/images/M/MV5BNjI4MTgyOTAxOV5BMl5BanBnXkFtZTgwMjQwOTA4NTE@._V1_SX640_SY720_.jpg)
 **San Andreas** is a 2015 American 3D disaster film directed by Brad Peyton. The screenplay was written by Carlton Cuse, with Andre Fabrizio and Jeremy Passmore receiving a story credit. The film stars an ensemble cast, including Dwayne Johnson, Carla Gugino, Alexandra Daddario, Hugo Johnstone-Burt, Art Parkinson, Ioan Gruffudd, Archie Panjabi, Paul Giamatti, Will Yun Lee and Kylie Minogue.
 
 Principal photography of the film began on April 22, 2014 in Australia and wrapped up on July 27 in San Francisco. The film was released worldwide in 2D and 3D on May 29, 2015. It received mixed reviews from critics and has grossed over $414 million worldwide.
@@ -7,7 +8,8 @@ Principal photography of the film began on April 22, 2014 in Australia and wrapp
 ** Beau Flynn
 ** Hiram Garcia
 ** Tripp Vinson
-* Release date :** May 27, 2015
+* **Release date :** May 27, 2015
+* **Budget :** $110 million
 
 
 
