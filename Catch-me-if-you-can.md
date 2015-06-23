@@ -4,10 +4,10 @@
 
 Development for the film started in 1980 but did not progress until 1997 when the film rights to Abagnale’s book were sold to Spielberg's DreamWorks. David Fincher, Gore Verbinski, Lasse Hallström, Miloš Forman and Cameron Crowe had all been possible candidates for director before Spielberg decided to direct. Filming took place from February to May 2002. The film was a financial and critical success, and the real Abagnale reacted positively to it.
 
-+Directed by: Steven Spielberg
-+Produced by: Steven Spielberg, Walter F. Parkes
-+Release date: December 25, 2002
-+Budget: $52 million
+* **Directed by: Steven Spielberg
+* **Produced by: Steven Spielberg, Walter F. Parkes
+* **Release date: December 25, 2002
+* **Budget: $52 million
 
 ##Cast##
 
